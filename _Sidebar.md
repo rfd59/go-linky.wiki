@@ -1,1 +1,2 @@
-- [Accueil](Go-Linky.md)
+- [Accueil](https://github.com/rfd59/go-linky/wiki/Go-Linky)
+- [Home](Go-Linky)
