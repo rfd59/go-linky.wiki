@@ -20,6 +20,7 @@ En résumé : **autonomie**, **simplicité** et **rapidité**.
 
 ## 🔦 Fonctionnement
 
+![](./test.png)
 ```mermaid
   info
 ```
