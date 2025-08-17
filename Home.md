@@ -8,7 +8,7 @@ C’est là qu’intervient **Go-Linky**, une application légère écrite en _G
 
 ## 🚀 Pourquoi utiliser Go-Linky ?
 
-Avec Go-Linky, vous pouvez :
+Avec **Go-Linky**, vous pouvez :
 
 - Lire en direct les données de votre compteur via son port série (TIC).
 - Bénéficier d’une compatibilité avec les deux modes de sortie : Historique et Standard.
@@ -18,16 +18,5 @@ Avec Go-Linky, vous pouvez :
   
 En résumé : **autonomie**, **simplicité** et **rapidité**.
 
-## 🔦 Fonctionnement
 
-![](./test.png)
-```mermaid
-  info
-```
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+# > En Construction...
