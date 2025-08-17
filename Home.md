@@ -18,4 +18,15 @@ Avec Go-Linky, vous pouvez :
   
 En résumé : **autonomie**, **simplicité** et **rapidité**.
 
----
+## 🔦 Fonctionnement
+
+```mermaid
+  info
+```
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
